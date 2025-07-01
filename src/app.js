@@ -1,8 +1,12 @@
 const express = require("express");
+const health = require("./routes/health");
+const orders = require("./routes/orders");
 
 function createApp() {
   const app = express();
   app.use(express.json());
+  app.use(health);
+  app.use(orders);
   return app;
 }
 
