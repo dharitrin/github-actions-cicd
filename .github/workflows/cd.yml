@@ -11,7 +11,7 @@ jobs:
     runs-on: ubuntu-latest
     environment: staging
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - run: ./deploy/staging.sh ${{ github.sha }}
 
   production:
@@ -19,5 +19,5 @@ jobs:
     runs-on: ubuntu-latest
     environment: production
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - run: ./deploy/production.sh ${{ github.sha }}
